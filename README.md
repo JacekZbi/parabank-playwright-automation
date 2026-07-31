@@ -1,16 +1,16 @@
-# Parabank Automated Test Suite (Playwright + Python)
+Parabank Automated Test Suite (Playwright + Python)
 
 
 ---
 
-## Key Features
+Key Features
 
 * **Page Object Model (POM):** Clean separation between test logic and UI elements for high maintainability.
 * **Pytest Integration:** Clean assertions, modular fixtures, and easy test execution.
 
 ---
 
-## Project Structure
+Project Structure
 
 ```text
 Playwright/
