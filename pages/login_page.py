@@ -20,3 +20,4 @@ class LoginPage:
 
     def click_register(self):
         self.register_link.click()
+        

@@ -46,4 +46,4 @@ def test_registration_password_mismatch(page: Page):
         "confirm_password": "MismatchPassword"
     })
     
-    expect(register_page.error_messages).to_contain_text("Passwords did not match.")
+    expect(page.locator("#repeatedPassword\\.errors")).to_have_text("Passwords did not match.")

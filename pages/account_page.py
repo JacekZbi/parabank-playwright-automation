@@ -8,3 +8,4 @@ class AccountPage:
 
     def get_welcome_title(self):
         return self.page_title.inner_text()
+    
